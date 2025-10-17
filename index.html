@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Osaka Site</title>
+
+    <!--& ========== Google Fonts Links ========== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--& ========== End Google Fonts Links ========== -->
+
+    <!--& ========== Fontawesome CSS Link ========== -->
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap-icons.min.css">
+    <!--& ========== End Fontawesome CSS Link ========== -->
+
+    <!--& ========== Bootstrap CSS Link ========== -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <!--& ========== End Bootstrap CSS Link ========== -->
+ <link rel="stylesheet" href="CSS/bootstrap-icons.min.css">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap" rel="stylesheet">
+    <!--& ========== Main CSS Link ========== -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <!--& ========== End Main CSS Link ========== -->
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#navbar-scroll">
+   
+<section class="allhome">
+  <div class="container"> <h1 class="display-5">Bookmarker</h1>
+<hr>
+<div class=" icons ">
+  <div class="div d-inline">
+<i class="fa-solid fa-bookmark fs-3 d-inline"></i>
+<h2 class="d-inline">Bookmark your favorite sites</h2>
+<i class="fa-solid fa-bookmark fs-3 d-inline"></i>
+
+  </div>
+
+</div>
+
+
+
+
+<label for=""><i class="fa-solid fa-book-bookmark pe-2"></i>  Site Name</label> 
+
+<div class=" mb-3 form ">
+
+  <input type="text" class="form-control" id="sitename" placeholder="BookMark Name">
+
+</div>
+<label for=""><i class="fa-solid fa-link pe-2" style="font-weight: bold;"></i>  Site URL</label> 
+
+<div class=" mb-3 form ">
+
+  <input type="text" class="form-control" id="urlname" placeholder="Website URL">
+
+</div>
+<div class="bt">
+  <button class="btn bb px-5" onclick="add ()"> Submet</button>
+</div>
+
+
+
+
+<hr>
+
+<table class="table text-center mt-4">
+  <thead>
+    <tr>
+      <th scope="col">index</th>
+      <th scope="col">Website Name</th>
+      <th scope="col">Visit</th>
+      <th scope="col">Delete</th>
+    </tr>
+  </thead>
+  <tbody id="item">
+    <!-- <tr>
+      <th scope="row">1</th>
+      <td>Mark</td>
+      <td><a href="https://www.google.com" class="btn btn-success"> <i class="fa-solid fa-eye pe-2"></i>
+Visit
+</a></td>
+    <td><a href="https://www.google.com" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i>
+Delete
+</a></td>    </tr> -->
+    
+  </tbody>
+</table>
+</div>
+</section>
+
+
+
+
+
+     <!-- ========== Bootstrap JS Link ========== -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+     <script src="./js/main.js"></script>
+    <!-- ========== End Bootstrap JS Link ========== -->
+  </body>
+</html>
